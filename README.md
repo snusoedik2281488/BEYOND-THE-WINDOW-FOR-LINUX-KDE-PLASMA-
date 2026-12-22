@@ -1,4 +1,4 @@
-# BEYOND-THE-WINDOW-FOR-LINUX-KDE-PLASMA-
+# BEYOND-THE-WINDOW-FOR-LINUX-KDE-PLASMA
 beyond-the-window-kde.tar.gz
 
 Это мод как и оригинал позволяет бегать за перса на своём рабочем столе
